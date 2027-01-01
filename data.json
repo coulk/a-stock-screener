@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31 15:17:41",
+  "generated_at": "2027-01-01 15:49:02",
   "market": "沪深主板",
   "total_spot": 5539,
   "candidates": 1056,
-  "kline_ok": 1056,
+  "kline_ok": 1055,
   "matched": 29,
   "new_count": 27,
   "broken_count": 121,
